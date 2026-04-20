@@ -1,0 +1,1 @@
+﻿{"api_key":"","model":"gpt-4o-mini","count":10,"workers":2,"max_retries":1,"case_timeout_sec":90,"selection_mode":"stratified","single_turn_review":true,"output_dir":"/mnt/c/Users/Administrator/Desktop/mas_outputs","use_proxy":true,"proxy_port":7890}

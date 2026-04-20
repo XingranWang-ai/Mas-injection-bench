@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and config
+.env
+.env.*
+config/terminal_config.json
+
+# Generated experiment artifacts
+T1/*
+!T1/.gitkeep
+A1/*
+!A1/.gitkeep
+local_exports/*
+!local_exports/.gitkeep
+coding_sandbox_batch/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
